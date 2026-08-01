@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Живая история — участник</title>
+<link rel="icon" type="image/png" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-brand">
+    <img src="logo.png" alt="Живая история" class="nav-logo">
+    Живая история
+  </a>
+  <div class="nav-links">
+    <a href="user.html" class="nav-link current">Участнику</a>
+    <a href="guide.html" class="nav-link">Волонтёру</a>
+  </div>
+</nav>
+
+<header class="hero wrap" style="padding-top:64px;padding-bottom:0;text-align:left">
+  <span class="eyebrow reveal">Участник маршрута</span>
+  <h1 class="reveal reveal-delay-1">Слушайте и смотрите<br>историю города</h1>
+  <p class="lede reveal reveal-delay-2">
+    Наведите камеру на QR-код у памятника — откроется историческая справка,
+    а видео и аудио от Базиля появятся по мере готовности. Рядом всегда есть
+    бонусная игра — просто для настроения.
+  </p>
+</header>
+
+<main class="wrap section-tight">
+  <div class="scan-cta reveal">
+    <div class="icon-ring">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 8V5a1 1 0 0 1 1-1h3M20 8V5a1 1 0 0 1-1-1h-3M4 16v3a1 1 0 0 0 1 1h3M20 16v3a1 1 0 0 0-1 1h-3" stroke-linecap="round"/><rect x="9" y="9" width="6" height="6" rx="1"/></svg>
+    </div>
+    <div class="txt">
+      <h2>Сканер QR-кода</h2>
+      <p>Откройте камеру и наведите на табличку у объекта</p>
+    </div>
+    <button class="btn btn-accent" onclick="openScanner()">Сканировать</button>
+  </div>
+
+  <section>
+    <h2 class="reveal">Объекты маршрута</h2>
+    <p class="lede reveal" style="margin-bottom:28px">Пять памятных мест исторического центра Армавира — можно открыть и без сканера.</p>
+    <div id="points-grid" class="grid"></div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<div id="modal-overlay" class="modal-overlay">
+  <div id="modal-sheet" class="modal-sheet"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
